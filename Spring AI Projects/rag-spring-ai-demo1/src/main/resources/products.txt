@@ -1,0 +1,417 @@
+# SMART SUPERMARKET – PRODUCT KNOWLEDGE BASE
+
+Store Name: Smart Supermarket
+Location: Mahindra World City, Chennai, India
+Currency: INR
+Last Updated: December 2026
+
+==================================================
+CATEGORY 1: FRUITS
+==================================================
+
+PRODUCT ID: F001
+PRODUCT NAME: Apple
+BRAND: Kashmir Fresh
+CATEGORY: Fruits
+SUBCATEGORY: Fresh Fruits
+DESCRIPTION: Fresh red apples sourced from Kashmir. Apples have a sweet and slightly tangy taste. They are rich in dietary fibre, vitamin C and antioxidants. Suitable for direct consumption, fruit salads and juice preparation.
+WEIGHT: 1 kg
+PRICE: Rs. 200
+UNIT PRICE: Rs. 20 per 100 grams
+ORIGIN: Kashmir, India
+STORAGE: Refrigerate for longer freshness.
+SHELF LIFE: 10-15 days under proper refrigeration.
+AVAILABILITY: Available
+
+PRODUCT ID: F002
+PRODUCT NAME: Green Apple
+BRAND: Imported Fresh
+CATEGORY: Fruits
+SUBCATEGORY: Fresh Fruits
+DESCRIPTION: Green apples have a crisp texture and a slightly sour taste. They are commonly used in salads, smoothies and desserts.
+WEIGHT: 1 kg
+PRICE: Rs. 240
+ORIGIN: Imported
+STORAGE: Refrigerate.
+AVAILABILITY: Available
+
+PRODUCT ID: F003
+PRODUCT NAME: Orange
+BRAND: Nagpur Fresh
+CATEGORY: Fruits
+SUBCATEGORY: Citrus Fruits
+DESCRIPTION: Fresh Nagpur oranges with juicy pulp and a sweet citrus flavour. A natural source of vitamin C. Suitable for eating directly and preparing fresh juice.
+WEIGHT: 1 kg
+PRICE: Rs. 100
+ORIGIN: Nagpur, India
+STORAGE: Store in a cool and dry place.
+AVAILABILITY: Available
+
+PRODUCT ID: F004
+PRODUCT NAME: Banana
+BRAND: Farm Fresh
+CATEGORY: Fruits
+SUBCATEGORY: Fresh Fruits
+DESCRIPTION: Naturally ripened yellow bananas. A convenient energy-rich fruit containing potassium and dietary fibre. Suitable for breakfast, smoothies and snacks.
+WEIGHT: 1 dozen
+PRICE: Rs. 60
+ORIGIN: Tamil Nadu, India
+STORAGE: Store at room temperature.
+AVAILABILITY: Available
+
+PRODUCT ID: F005
+PRODUCT NAME: Mango
+BRAND: Alphonso Gold
+CATEGORY: Fruits
+SUBCATEGORY: Tropical Fruits
+DESCRIPTION: Premium Alphonso mangoes known for their rich sweetness, aroma and smooth pulp. Suitable for eating directly, making mango shakes, desserts and smoothies.
+WEIGHT: 1 kg
+PRICE: Rs. 350
+ORIGIN: Maharashtra, India
+AVAILABILITY: Seasonal
+STORAGE: Store at room temperature until ripe.
+
+PRODUCT ID: F006
+PRODUCT NAME: Watermelon
+BRAND: Farm Fresh
+CATEGORY: Fruits
+SUBCATEGORY: Melons
+DESCRIPTION: Fresh watermelon with a juicy red interior and refreshing sweet taste. Contains high water content. Suitable for fresh consumption and juice preparation.
+WEIGHT: 1 piece approximately 3 kg
+PRICE: Rs. 90
+ORIGIN: Karnataka, India
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 2: VEGETABLES
+==================================================
+
+PRODUCT ID: V001
+PRODUCT NAME: Tomato
+BRAND: Farm Fresh
+CATEGORY: Vegetables
+SUBCATEGORY: Daily Vegetables
+DESCRIPTION: Fresh red tomatoes used in curries, soups, salads and sauces. They contain vitamin C and lycopene.
+WEIGHT: 1 kg
+PRICE: Rs. 40
+ORIGIN: Karnataka, India
+AVAILABILITY: Available
+
+PRODUCT ID: V002
+PRODUCT NAME: Potato
+BRAND: Farm Fresh
+CATEGORY: Vegetables
+SUBCATEGORY: Root Vegetables
+DESCRIPTION: Fresh potatoes suitable for frying, boiling, baking and preparing Indian dishes such as aloo curry and masala dosa.
+WEIGHT: 1 kg
+PRICE: Rs. 35
+ORIGIN: Karnataka, India
+AVAILABILITY: Available
+
+PRODUCT ID: V003
+PRODUCT NAME: Onion
+BRAND: Farm Fresh
+CATEGORY: Vegetables
+SUBCATEGORY: Bulb Vegetables
+DESCRIPTION: Fresh red onions used in curries, biryani, salads and everyday cooking. They provide flavour and aroma to food.
+WEIGHT: 1 kg
+PRICE: Rs. 45
+ORIGIN: Maharashtra, India
+AVAILABILITY: Available
+
+PRODUCT ID: V004
+PRODUCT NAME: Carrot
+BRAND: Farm Fresh
+CATEGORY: Vegetables
+SUBCATEGORY: Root Vegetables
+DESCRIPTION: Fresh orange carrots with a naturally sweet flavour. Suitable for salads, soups, juices and cooked dishes.
+WEIGHT: 1 kg
+PRICE: Rs. 60
+ORIGIN: Ooty, India
+AVAILABILITY: Available
+
+PRODUCT ID: V005
+PRODUCT NAME: Spinach
+BRAND: Green Farm
+CATEGORY: Vegetables
+SUBCATEGORY: Leafy Vegetables
+DESCRIPTION: Fresh green spinach leaves used in palak paneer, soups, smoothies and other dishes. A source of iron and vitamins.
+WEIGHT: 250 grams
+PRICE: Rs. 30
+ORIGIN: Karnataka, India
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 3: ELECTRONICS
+==================================================
+
+PRODUCT ID: E001
+PRODUCT NAME: Apple iPhone 17
+BRAND: Apple
+CATEGORY: Electronics
+SUBCATEGORY: Smartphones
+DESCRIPTION: Apple iPhone 17 is a premium smartphone running Apple's iOS operating system. It features a high-resolution display, advanced camera system, powerful processor and modern connectivity features.
+STORAGE: 256 GB
+DISPLAY: 6.3-inch Super Retina XDR OLED
+OPERATING SYSTEM: iOS
+CAMERA: 48 MP Fusion main camera
+BATTERY: Built-in rechargeable battery
+PRICE: Rs. 79,900
+WARRANTY: 1 year manufacturer warranty
+AVAILABILITY: Available
+TARGET USERS: Users looking for a premium smartphone, photography, video recording and everyday productivity.
+
+PRODUCT ID: E002
+PRODUCT NAME: Samsung Galaxy S25
+BRAND: Samsung
+CATEGORY: Electronics
+SUBCATEGORY: Smartphones
+DESCRIPTION: Samsung Galaxy S25 is a premium Android smartphone featuring a high-quality AMOLED display, advanced camera system and Galaxy AI capabilities. Suitable for photography, gaming and multitasking.
+STORAGE: 256 GB
+DISPLAY: 6.2-inch Dynamic AMOLED 2X
+OPERATING SYSTEM: Android
+CAMERA: 50 MP main camera
+BATTERY: Built-in rechargeable battery
+PRICE: Rs. 74,999
+WARRANTY: 1 year manufacturer warranty
+AVAILABILITY: Available
+TARGET USERS: Android users interested in photography, gaming and productivity.
+
+PRODUCT ID: E003
+PRODUCT NAME: Apple Watch Series 11
+BRAND: Apple
+CATEGORY: Electronics
+SUBCATEGORY: Smartwatches
+DESCRIPTION: Apple Watch Series 11 is a wearable smartwatch designed to work with compatible iPhones. It provides activity tracking, heart rate monitoring, notifications and fitness-related features.
+DISPLAY: Always-On Retina display
+CONNECTIVITY: Bluetooth and Wi-Fi
+COMPATIBILITY: iPhone
+PRICE: Rs. 46,900
+WARRANTY: 1 year manufacturer warranty
+AVAILABILITY: Available
+
+PRODUCT ID: E004
+PRODUCT NAME: Dell Inspiron 15
+BRAND: Dell
+CATEGORY: Electronics
+SUBCATEGORY: Laptops
+DESCRIPTION: Dell Inspiron 15 is a laptop designed for students, professionals and home users. Suitable for office applications, web browsing, online learning and programming.
+PROCESSOR: Intel Core i5
+RAM: 16 GB
+STORAGE: 512 GB SSD
+DISPLAY: 15.6-inch Full HD
+OPERATING SYSTEM: Windows 11
+PRICE: Rs. 62,000
+WARRANTY: 1 year manufacturer warranty
+AVAILABILITY: Available
+
+PRODUCT ID: E005
+PRODUCT NAME: Sony WH-1000XM5
+BRAND: Sony
+CATEGORY: Electronics
+SUBCATEGORY: Headphones
+DESCRIPTION: Premium wireless over-ear headphones with active noise cancellation, Bluetooth connectivity and high-quality audio reproduction. Suitable for music, travel, office work and online meetings.
+CONNECTIVITY: Bluetooth
+FEATURE: Active Noise Cancellation
+BATTERY LIFE: Up to 30 hours (manufacturer specification)
+PRICE: Rs. 24,990
+WARRANTY: 1 year manufacturer warranty
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 4: GROCERY
+==================================================
+
+PRODUCT ID: G001
+PRODUCT NAME: India Gate Basmati Rice
+BRAND: India Gate
+CATEGORY: Grocery
+SUBCATEGORY: Rice
+DESCRIPTION: Premium long-grain basmati rice with a distinctive aroma. Suitable for biryani, pulao and special rice preparations.
+WEIGHT: 5 kg
+PRICE: Rs. 450
+USAGE: Biryani, pulao and daily cooking.
+SHELF LIFE: 12 months
+AVAILABILITY: Available
+
+PRODUCT ID: G002
+PRODUCT NAME: Aashirvaad Whole Wheat Atta
+BRAND: Aashirvaad
+CATEGORY: Grocery
+SUBCATEGORY: Flour
+DESCRIPTION: Whole wheat flour made from wheat grains. Commonly used to prepare chapatis, rotis and parathas.
+WEIGHT: 5 kg
+PRICE: Rs. 250
+USAGE: Chapati, roti and paratha preparation.
+AVAILABILITY: Available
+
+PRODUCT ID: G003
+PRODUCT NAME: Tata Salt
+BRAND: Tata
+CATEGORY: Grocery
+SUBCATEGORY: Salt
+DESCRIPTION: Iodised common salt used for everyday cooking and seasoning.
+WEIGHT: 1 kg
+PRICE: Rs. 28
+USAGE: Cooking and food seasoning.
+AVAILABILITY: Available
+
+PRODUCT ID: G004
+PRODUCT NAME: Fortune Sunflower Oil
+BRAND: Fortune
+CATEGORY: Grocery
+SUBCATEGORY: Cooking Oil
+DESCRIPTION: Refined sunflower cooking oil suitable for frying, sautéing and regular Indian cooking.
+QUANTITY: 1 litre
+PRICE: Rs. 145
+USAGE: Frying and everyday cooking.
+AVAILABILITY: Available
+
+PRODUCT ID: G005
+PRODUCT NAME: Maggi 2-Minute Noodles
+BRAND: Maggi
+CATEGORY: Grocery
+SUBCATEGORY: Instant Food
+DESCRIPTION: Instant noodles with a tastemaker seasoning packet. Convenient snack or quick meal option.
+WEIGHT: 70 grams
+PRICE: Rs. 15
+PREPARATION TIME: Approximately 2 minutes as directed on pack.
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 5: DAIRY PRODUCTS
+==================================================
+
+PRODUCT ID: D001
+PRODUCT NAME: Amul Butter
+BRAND: Amul
+CATEGORY: Dairy
+SUBCATEGORY: Butter
+DESCRIPTION: Pasteurised salted butter made from milk fat. Suitable for bread, toast, cooking and baking.
+WEIGHT: 500 grams
+PRICE: Rs. 290
+STORAGE: Refrigerate.
+AVAILABILITY: Available
+
+PRODUCT ID: D002
+PRODUCT NAME: Amul Taaza Milk
+BRAND: Amul
+CATEGORY: Dairy
+SUBCATEGORY: Milk
+DESCRIPTION: Toned milk suitable for drinking, tea, coffee and everyday household use.
+QUANTITY: 1 litre
+PRICE: Rs. 60
+STORAGE: Refrigerate.
+AVAILABILITY: Available
+
+PRODUCT ID: D003
+PRODUCT NAME: Amul Cheese Slices
+BRAND: Amul
+CATEGORY: Dairy
+SUBCATEGORY: Cheese
+DESCRIPTION: Processed cheese slices suitable for sandwiches, burgers and snacks.
+WEIGHT: 200 grams
+PRICE: Rs. 140
+STORAGE: Refrigerate.
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 6: BEVERAGES
+==================================================
+
+PRODUCT ID: B001
+PRODUCT NAME: Coca-Cola
+BRAND: Coca-Cola
+CATEGORY: Beverages
+SUBCATEGORY: Soft Drinks
+DESCRIPTION: Carbonated soft drink with a cola flavour. Best served chilled.
+QUANTITY: 750 ml
+PRICE: Rs. 40
+AVAILABILITY: Available
+
+PRODUCT ID: B002
+PRODUCT NAME: Real Orange Juice
+BRAND: Real
+CATEGORY: Beverages
+SUBCATEGORY: Fruit Juice
+DESCRIPTION: Packaged orange fruit juice with a citrus flavour. Suitable as a ready-to-drink beverage.
+QUANTITY: 1 litre
+PRICE: Rs. 120
+AVAILABILITY: Available
+
+PRODUCT ID: B003
+PRODUCT NAME: Nescafe Classic Coffee
+BRAND: Nescafe
+CATEGORY: Beverages
+SUBCATEGORY: Coffee
+DESCRIPTION: Instant coffee powder used to prepare hot and cold coffee beverages.
+WEIGHT: 100 grams
+PRICE: Rs. 350
+PREPARATION: Mix with hot water or milk.
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 7: PERSONAL CARE
+==================================================
+
+PRODUCT ID: P001
+PRODUCT NAME: Dove Cream Beauty Bathing Bar
+BRAND: Dove
+CATEGORY: Personal Care
+SUBCATEGORY: Soap
+DESCRIPTION: Beauty bathing bar formulated with moisturising ingredients. Used for everyday body cleansing.
+WEIGHT: 100 grams
+PRICE: Rs. 60
+AVAILABILITY: Available
+
+PRODUCT ID: P002
+PRODUCT NAME: Colgate Strong Teeth Toothpaste
+BRAND: Colgate
+CATEGORY: Personal Care
+SUBCATEGORY: Oral Care
+DESCRIPTION: Fluoride toothpaste designed for everyday dental hygiene and cavity protection.
+WEIGHT: 200 grams
+PRICE: Rs. 120
+AVAILABILITY: Available
+
+PRODUCT ID: P003
+PRODUCT NAME: Head and Shoulders Anti-Dandruff Shampoo
+BRAND: Head and Shoulders
+CATEGORY: Personal Care
+SUBCATEGORY: Hair Care
+DESCRIPTION: Anti-dandruff shampoo designed to help control visible dandruff with regular use.
+QUANTITY: 180 ml
+PRICE: Rs. 190
+AVAILABILITY: Available
+
+==================================================
+CATEGORY 8: HOME AND KITCHEN
+==================================================
+
+PRODUCT ID: H001
+PRODUCT NAME: Prestige Pressure Cooker
+BRAND: Prestige
+CATEGORY: Home and Kitchen
+SUBCATEGORY: Cookware
+DESCRIPTION: Aluminium pressure cooker designed for preparing rice, dal, vegetables and other meals using pressure cooking.
+CAPACITY: 3 litres
+MATERIAL: Aluminium
+PRICE: Rs. 1,450
+WARRANTY: Manufacturer warranty as per product packaging.
+AVAILABILITY: Available
+
+PRODUCT ID: H002
+PRODUCT NAME: Philips Mixer Grinder
+BRAND: Philips
+CATEGORY: Home and Kitchen
+SUBCATEGORY: Kitchen Appliances
+DESCRIPTION: Electric mixer grinder used for grinding spices, preparing chutneys and making food pastes.
+POWER: 750 watts
+JAR COUNT: 3
+PRICE: Rs. 3,499
+WARRANTY: 2 years manufacturer warranty
+AVAILABILITY: Available
+
+==================================================
+END OF PRODUCT CATALOGUE
+==================================================
